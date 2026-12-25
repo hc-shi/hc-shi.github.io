@@ -11,7 +11,7 @@ export const education: TimelineEntry[] = [
 
 export const teachingAndTalks: CompactEntry[] = [
   {
-    label: "“Can recursive models think differently, not just long?”",
+    label: "“Can recursive models think differently, not just longer?”",
     place: { name: "NICE", href: "https://nice-intl.github.io/" },
     period: "Nov 2026",
   },

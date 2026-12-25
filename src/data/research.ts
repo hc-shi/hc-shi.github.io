@@ -30,6 +30,7 @@ export const topics: Topic[] = [
 
 // Authors, venues and years verified on 2026-10-19 against publisher DOI records (via OpenAlex)
 // and arXiv. "*" = equal contribution (per the CV). Corresponding authors are not marked.
+// ICS: accepted at ICLR 2027, as the owner said on 2026-12-25; title and authors as on arXiv v2.
 export const publications: Publication[] = [
   // Latent Reasoning & Test-Time Scaling
   {
@@ -39,8 +40,8 @@ export const publications: Publication[] = [
       "Haochen Shi", "Tianwen Fu", "Qianggang Ding", "Yinhan Lu", "Yizhan Li",
       "Huan Zhang", "Yajie Zhao", "Xingdi Yuan", "Hengyang Lu", "Bang Liu",
     ],
-    venue: "Preprint",
-    year: 2026,
+    venue: "ICLR",
+    year: 2027,
     topic: "recursive-reasoning",
     representative: true,
     tldr: "Searches over recursive reasoning functions to explore diverse reasoning traces, without any additional training. Highest mean accuracy on six reasoning tasks, with up to 100× fewer FLOPs than scaling baselines.",

@@ -60,6 +60,10 @@ describe("publications", () => {
     }
   });
 
+  it("lists ICS at ICLR 2027 (accepted, as the owner said on 2026-12-25)", () => {
+    expect(byId("ics")).toMatchObject({ venue: "ICLR", year: 2027 });
+  });
+
   it("keeps the author corrections verified on 2026-10-19", () => {
     expect(byId("ssal").authors.slice(2, 6)).toEqual(["Yangyang Kang", "Kun Kuang", "Siliang Tang", "Zhuoren Jiang"]);
     expect(byId("consensus-graph").authors).toEqual([
@@ -101,7 +105,7 @@ describe("cv", () => {
   it("lists the two talks first, newest first, as topic at place", () => {
     expect(teachingAndTalks.slice(0, 2)).toEqual([
       {
-        label: "“Can recursive models think differently, not just long?”",
+        label: "“Can recursive models think differently, not just longer?”",
         place: { name: "NICE", href: "https://nice-intl.github.io/" },
         period: "Nov 2026",
       },

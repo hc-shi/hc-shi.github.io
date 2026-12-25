@@ -13,12 +13,17 @@ describe("home page", () => {
   });
 
   it.each([
-    ["“Can recursive models think differently, not just long?”", "https://nice-intl.github.io/", "NICE"],
+    ["“Can recursive models think differently, not just longer?”", "https://nice-intl.github.io/", "NICE"],
     ["“Self-improving agents through evolving skill networks”", "https://ubc-tea.github.io/lab-web/", "TEA Lab, UBC"],
   ])("shows the talk on %s and links where it was given", (topic, href, place) => {
     const link = `<a href="${href}" target="_blank" rel="noopener noreferrer" class="[^"]*">${place}</a>`;
     const escaped = topic.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     expect(html).toMatch(new RegExp(`<span>${escaped} at ${link}</span>`));
+  });
+
+  it("shows ICS at ICLR 2027, where it was accepted, and no representative as a preprint", () => {
+    expect(html).toContain("ICLR · 2027");
+    expect(html).not.toContain("Preprint · ");
   });
 
   it("links nothing in rows without a place", () => {
